@@ -1,0 +1,5 @@
+body { font-family: system-ui, Arial, sans-serif; background:#f7f7f9; color:#111; }
+.container { max-width:700px; margin:48px auto; padding:24px; background:#fff; box-shadow:0 4px 18px rgba(0,0,0,0.06); border-radius:8px; }
+h1 { margin:0 0 8px 0; }
+button { padding:8px 12px; border-radius:6px; border:1px solid #ccc; background:#007acc; color:#fff; cursor:pointer; }
+pre { background:#f3f3f5; padding:12px; border-radius:6px; overflow:auto; }
